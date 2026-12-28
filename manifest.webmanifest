@@ -1,7 +1,7 @@
 {
   "name": "TryOne",
   "short_name": "TryOne",
-  "start_url": "/tryone-app/",
+  "start_url": "./",
   "display": "standalone",
   "background_color": "#FDEEF3",
   "theme_color": "#D6336C",
